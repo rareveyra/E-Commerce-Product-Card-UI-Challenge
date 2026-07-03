@@ -1,0 +1,73 @@
+body{
+    background:gray;
+    height:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.card{
+    background:white;
+    border-radius:20px;
+    padding:16px;
+    width:380px;
+}
+.card img{
+    width:100%;
+    border-radius:20px;
+}
+.title{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+.title h1{
+    font-size:32px;
+    color:black;
+    font-family:Arial, Helvetica, sans-serif
+}
+
+.price{
+    background:rgb(180, 91, 59);
+    border-radius:40px;
+    border:none;
+    padding:1px 10px;
+}
+.price h1{
+    color:white;
+    font-size:20px;
+}
+.card p{
+    color:gray;
+    font-size:18px;
+}
+.description{
+    display:flex;
+    align-items:center;
+}
+.description p{
+    color:black;
+    font-size:14px;
+     background:rgb(255, 146, 106);
+    border-radius:30px;
+    border:none;
+    padding:5px 10px;
+    
+}
+.quantity{
+    margin:30px;
+}
+
+button{
+    background:rgb(180, 91, 59);
+    color:white;
+    border-radius:20px;
+    border:none;
+    width:100%;
+    font-size:32px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:rgb(255, 146, 106);
+}
